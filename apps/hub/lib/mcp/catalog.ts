@@ -234,6 +234,17 @@ export const MCP_CATALOG: readonly McpCatalogEntry[] = [
     url: "https://mcp.deepwiki.com/mcp",
   },
   {
+    auth: "none",
+    description:
+      "Clinical health guides, medical hubs, and WHO Asia-Pacific health calculators.",
+    docsUrl: "https://github.com/healthvietnam/healthvietnam.com",
+    icon: "/mcp-icons/health-vietnam.svg",
+    id: "health-vietnam",
+    name: "Health Vietnam",
+    transport: "http",
+    url: "https://healthvietnam.com/mcp",
+  },
+  {
     auth: "oauth",
     description: "Tasks, projects, deadlines, and personal productivity.",
     docsUrl: "https://developer.todoist.com/api/v1/",
